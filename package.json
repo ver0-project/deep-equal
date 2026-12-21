@@ -49,8 +49,8 @@
 		"publint": "^0.3.25",
 		"react-fast-compare": "^3.2.4",
 		"semantic-release": "^26.0.2",
-		"typescript": "^7.0.2",
-		"vite-plus": "^1.10.0"
+		"typescript": "^7.1.2",
+		"vite-plus": "^1.11.0"
 	},
 	"engines": {
 		"node": ">=20"
